@@ -1,0 +1,65 @@
+[
+ {
+  "style": "t",
+  "name": "Short time",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:t>",
+  "example_en_us_utc": "12:00 AM"
+ },
+ {
+  "style": "T",
+  "name": "Long time",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:T>",
+  "example_en_us_utc": "12:00:00 AM"
+ },
+ {
+  "style": "d",
+  "name": "Short date",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:d>",
+  "example_en_us_utc": "1/1/2027"
+ },
+ {
+  "style": "D",
+  "name": "Long date",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:D>",
+  "example_en_us_utc": "January 1, 2027"
+ },
+ {
+  "style": "f",
+  "name": "Short date/time",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:f>",
+  "example_en_us_utc": "January 1, 2027 at 12:00 AM"
+ },
+ {
+  "style": "F",
+  "name": "Long date/time",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:F>",
+  "example_en_us_utc": "Friday, January 1, 2027 at 12:00 AM"
+ },
+ {
+  "style": "s",
+  "name": "Numeric date/time",
+  "in_discord_docs": false,
+  "code": "<t:1798761600:s>",
+  "example_en_us_utc": "1/1/2027, 12:00 AM"
+ },
+ {
+  "style": "S",
+  "name": "Numeric date/long time",
+  "in_discord_docs": false,
+  "code": "<t:1798761600:S>",
+  "example_en_us_utc": "1/1/2027, 12:00:00 AM"
+ },
+ {
+  "style": "R",
+  "name": "Relative",
+  "in_discord_docs": true,
+  "code": "<t:1798761600:R>",
+  "example_en_us_utc": "in 2 hours"
+ }
+]

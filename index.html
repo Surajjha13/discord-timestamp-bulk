@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulk Discord Timestamps: Turn a Schedule Into Codes</title>
+<meta name="description" content="Paste your event list as you would say it. Every line becomes a Discord code that shows each member their own local time.">
+<link rel="canonical" href="https://surajjha13.github.io/discord-timestamp-bulk/">
+<meta property="og:title" content="Discord timestamps for a whole schedule">
+<meta property="og:description" content="Paste your event list as you would say it. Every line becomes a Discord code that shows each member their own local time.">
+<meta property="og:url" content="https://surajjha13.github.io/discord-timestamp-bulk/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%227%22%20fill%3D%22%234752c4%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2222%22%20font-family%3D%22sans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2214%22%20text-anchor%3D%22middle%22%20fill%3D%22%23fff%22%3E%3At%3C%2Ftext%3E%3C%2Fsvg%3E">
+<style>
+:root{--brand:#4752c4;--accent:#4752c4;--ink:#1b1f24;--muted:#58606a;--line:#d8dce1;--bg:#f7f7f5;--card:#fff;--bad:#a02a1c;--r:4px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--accent:color-mix(in srgb,#4752c4 45%,#fff);--ink:#e8eaed;--muted:#a4abb4;--line:#3a4048;--bg:#15181c;--card:#1e2227;--bad:#ff9d8f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main,footer{max-width:980px;margin:0 auto;padding:0 16px}
+main{padding-top:36px}
+h1,h2{font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.8rem,5vw,2.6rem);margin:0 0 10px}
+h2{font-size:1.4rem;margin:42px 0 8px}
+p,ul{max-width:68ch}
+.lead{color:var(--muted);font-size:1.08rem;margin:0 0 26px}
+a{color:var(--accent)}
+label{font-weight:600;display:block;margin-bottom:6px}
+textarea,input,select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:var(--r);max-width:100%}
+textarea{width:100%;min-height:150px;padding:12px;font-family:ui-monospace,Consolas,monospace;font-size:.95rem;resize:vertical}
+input,select{padding:9px 10px}
+#input[type=search]{width:min(460px,100%)}
+input[type=number]{width:120px}
+button{padding:9px 16px;cursor:pointer;font-weight:600}
+button.main{background:var(--brand);border-color:var(--brand);color:#fff}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#help{color:var(--muted);margin:8px 0}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:14px 0}
+#status{font-weight:600;margin:18px 0 8px}
+.scroll{overflow:auto;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+#result{max-height:75vh}
+.fit{width:fit-content;max-width:100%}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{font-size:.85rem;color:var(--muted);white-space:nowrap}
+#result th{position:sticky;top:0;background:var(--card)}
+.bad{color:var(--bad)}
+footer{color:var(--muted);padding-block:32px 48px;margin-top:44px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<main>
+<h1>Discord timestamps for a whole schedule</h1>
+<p class="lead">Paste your event list as you would say it. Every line becomes a Discord code that shows each member their own local time.</p>
+
+<label for="input">One event per line: name | when</label>
+<textarea id="input" spellcheck="false" aria-describedby="help">Raid night | saturday 8pm
+Movie | tomorrow 21:30
+Tournament | mar 20 6pm
+Patch notes | next friday 10am PST</textarea>
+<p id="help">A comma or a tab works in place of the bar. Add UTC, EST, PT and so on to override the zone for one line.</p>
+<div class="row">
+<div><label for="tz">Times are in</label><input id="tz" data-opt list="zones" autocomplete="off"><datalist id="zones"></datalist></div><div><label for="style">Show as</label><select id="style" data-opt><option value="F">Long date and time</option><option value="f">Date and time</option><option value="D">Date</option><option value="t">Time</option><option value="R">Countdown</option></select></div>
+<button class="main" id="csv">Download CSV</button>
+<button id="copy">Copy message</button>
+<button id="clear">Clear</button>
+</div>
+
+<p id="status" role="status"></p>
+<div class="scroll" id="result" tabindex="0" role="region" aria-label="Results"><table><thead><tr id="head"></tr></thead><tbody id="out"></tbody></table></div>
+
+<h2>Post the schedule</h2>
+<p>Copy message puts every event on its own line with both codes, ready to paste into a channel. Discord turns them into dates in each reader's time zone and language, and the countdown keeps itself up to date.</p>
+<h2>Dates it understands</h2>
+<ul>
+<li>today, tomorrow, saturday, next friday</li>
+<li>mar 20, 20 mar 2027, 2027-03-20, 3/20 (month first)</li>
+<li>8pm, 8:30 pm, 20:30, noon, midnight</li>
+</ul>
+<p>Check the &quot;Read as&quot; column before you post. When the clocks change, some times happen twice or not at all, and the result says so.</p>
+<h2>Limits</h2>
+<p>IST is read as India and CST as US Central. Write a city zone such as Asia/Shanghai if you mean something else. A code is one fixed moment, so a weekly raid needs a new one each week.</p>
+<p>For one date with a live preview of every style, use the <a href="https://timestampgen.com/">Discord timestamp generator</a>. The <a href="https://timestampgen.com/discord-timestamp-format/">format reference</a> explains each letter.</p>
+
+<h2>Free data files</h2>
+<ul>
+<li>The nine style letters with an example, and whether Discord documents them: <a href="data/timestamp-styles.csv">CSV</a>, <a href="data/timestamp-styles.json">JSON</a></li>
+<li>UTC offset of every IANA zone in January and July 2027: <a href="data/time-zone-offsets-2027.csv">CSV</a>, <a href="data/time-zone-offsets-2027.json">JSON</a></li>
+</ul>
+</main>
+<footer>Made by the author of <a href="https://timestampgen.com/">TimestampGen</a>. The code is free to reuse, and so are the data files with credit: <a href="https://github.com/Surajjha13/discord-timestamp-bulk">source on GitHub</a>.</footer>
+<script type="module">
+import * as tool from './lib/bulk.js';
+import { toCsv } from './lib/lines.js';
+const $ = (id) => document.getElementById(id);
+let data, last = { rows: [] };
+import { allZones, detectZone } from './lib/timestamp.js';
+$('zones').append(...allZones().map((z) => new Option(z)));
+$('tz').value = detectZone();
+const options = () => Object.fromEntries([...document.querySelectorAll('[data-opt]')].map((e) => [e.id, e.value]));
+function render() {
+  last = tool.run($('input').value, options(), data);
+  const columns = last.columns ?? tool.columns;
+  $('head').replaceChildren(...columns.map((c) => Object.assign(document.createElement('th'), { textContent: c, scope: 'col' })));
+  $('out').replaceChildren(...last.rows.map((r) => {
+    const tr = document.createElement('tr');
+    if (r.bad || r.error) tr.className = 'bad';
+    if (r.error) { tr.insertCell().textContent = r.input; const td = tr.insertCell(); td.colSpan = columns.length - 1; td.textContent = r.error; }
+    else r.cells.forEach((v) => { tr.insertCell().textContent = v; });
+    return tr;
+  }));
+  const failed = last.rows.filter((r) => r.error).length;
+  $('status').textContent = [last.note, failed ? `${failed} ${failed === 1 ? 'line' : 'lines'} could not be used` : ''].filter(Boolean).join('. ') || 'Nothing to show yet.';
+  $('csv').disabled = !last.rows.length;
+}
+$('input').addEventListener('input', render);
+document.querySelectorAll('[data-opt]').forEach((e) => e.addEventListener('input', render));
+$('clear').addEventListener('click', () => { $('input').value = ''; render(); $('input').focus(); });
+$('copy').addEventListener('click', async () => {
+  const text = last.rows.filter((r) => !r.error).map(({ cells: [name, , code, count] }) => `${name ? `**${name}** ` : ''}${code}${code === count ? '' : ` (${count})`}`).join('\n');
+  try { await navigator.clipboard.writeText(text); $('copy').textContent = 'Copied'; } catch { $('copy').textContent = 'Copy failed'; }
+  setTimeout(() => { $('copy').textContent = 'Copy message'; }, 1500);
+});
+$('csv').addEventListener('click', () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob(['\ufeff', toCsv(last.columns ?? tool.columns, last.rows)], { type: 'text/csv' }));
+  a.download = 'discord-timestamps.csv'; a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+render();
+</script>
+</body>
+</html>

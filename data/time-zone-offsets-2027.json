@@ -1,0 +1,2516 @@
+[
+ {
+  "zone": "Africa/Abidjan",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Accra",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Addis_Ababa",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Algiers",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Asmera",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Bamako",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Bangui",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Banjul",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Bissau",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Blantyre",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Brazzaville",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Bujumbura",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Cairo",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Africa/Casablanca",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Ceuta",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Africa/Conakry",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Dakar",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Dar_es_Salaam",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Djibouti",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Douala",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/El_Aaiun",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Freetown",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Gaborone",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Harare",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Johannesburg",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Juba",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Kampala",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Khartoum",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Kigali",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Kinshasa",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Lagos",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Libreville",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Lome",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Luanda",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Lubumbashi",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Lusaka",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Malabo",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Maputo",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Maseru",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Mbabane",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Mogadishu",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Monrovia",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Nairobi",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Ndjamena",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Niamey",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Nouakchott",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Ouagadougou",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Porto-Novo",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Sao_Tome",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Tripoli",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Tunis",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Africa/Windhoek",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Adak",
+  "january_2027": "UTC-10:00",
+  "july_2027": "UTC-09:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Anchorage",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Anguilla",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Antigua",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Araguaina",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/La_Rioja",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/Rio_Gallegos",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/Salta",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/San_Juan",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/San_Luis",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/Tucuman",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Argentina/Ushuaia",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Aruba",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Asuncion",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Bahia",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Bahia_Banderas",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Barbados",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Belem",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Belize",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Blanc-Sablon",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Boa_Vista",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Bogota",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Boise",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Buenos_Aires",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cambridge_Bay",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Campo_Grande",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cancun",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Caracas",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Catamarca",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cayenne",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cayman",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Chicago",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Chihuahua",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Ciudad_Juarez",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Coral_Harbour",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cordoba",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Costa_Rica",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Coyhaique",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Creston",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Cuiaba",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Curacao",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Danmarkshavn",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Dawson",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Dawson_Creek",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Denver",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Detroit",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Dominica",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Edmonton",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Eirunepe",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/El_Salvador",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Fort_Nelson",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Fortaleza",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Glace_Bay",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Godthab",
+  "january_2027": "UTC-02:00",
+  "july_2027": "UTC-01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Goose_Bay",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Grand_Turk",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Grenada",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Guadeloupe",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Guatemala",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Guayaquil",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Guyana",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Halifax",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Havana",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Hermosillo",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Indiana/Knox",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Marengo",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Petersburg",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Tell_City",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Vevay",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Vincennes",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indiana/Winamac",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Indianapolis",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Inuvik",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Iqaluit",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Jamaica",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Jujuy",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Juneau",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Kentucky/Monticello",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Kralendijk",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/La_Paz",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Lima",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Los_Angeles",
+  "january_2027": "UTC-08:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Louisville",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Lower_Princes",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Maceio",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Managua",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Manaus",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Marigot",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Martinique",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Matamoros",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Mazatlan",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Mendoza",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Menominee",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Merida",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Metlakatla",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Mexico_City",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Miquelon",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Moncton",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Monterrey",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Montevideo",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Montserrat",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Nassau",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/New_York",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Nome",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Noronha",
+  "january_2027": "UTC-02:00",
+  "july_2027": "UTC-02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/North_Dakota/Beulah",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/North_Dakota/Center",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/North_Dakota/New_Salem",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Ojinaga",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Panama",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Paramaribo",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Phoenix",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Port-au-Prince",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Port_of_Spain",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Porto_Velho",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Puerto_Rico",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Punta_Arenas",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Rankin_Inlet",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Recife",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Regina",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Resolute",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Rio_Branco",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Santarem",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Santiago",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Santo_Domingo",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Sao_Paulo",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Scoresbysund",
+  "january_2027": "UTC-02:00",
+  "july_2027": "UTC-01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Sitka",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/St_Barthelemy",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/St_Johns",
+  "january_2027": "UTC-03:30",
+  "july_2027": "UTC-02:30",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/St_Kitts",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/St_Lucia",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/St_Thomas",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/St_Vincent",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Swift_Current",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Tegucigalpa",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Thule",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Tijuana",
+  "january_2027": "UTC-08:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Toronto",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Tortola",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Vancouver",
+  "january_2027": "UTC-08:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Whitehorse",
+  "january_2027": "UTC-07:00",
+  "july_2027": "UTC-07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "America/Winnipeg",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-05:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "America/Yakutat",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Antarctica/Casey",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/Davis",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/DumontDUrville",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/Macquarie",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Antarctica/Mawson",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/McMurdo",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Antarctica/Palmer",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/Rothera",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/Syowa",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Antarctica/Troll",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Antarctica/Vostok",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Arctic/Longyearbyen",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Aden",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Almaty",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Amman",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Anadyr",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Aqtau",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Aqtobe",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Ashgabat",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Atyrau",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Baghdad",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Bahrain",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Baku",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Bangkok",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Barnaul",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Beirut",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Bishkek",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Brunei",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Calcutta",
+  "january_2027": "UTC+05:30",
+  "july_2027": "UTC+05:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Chita",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Colombo",
+  "january_2027": "UTC+05:30",
+  "july_2027": "UTC+05:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Damascus",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Dhaka",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Dili",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Dubai",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Dushanbe",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Famagusta",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Gaza",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Hebron",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Hong_Kong",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Hovd",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Irkutsk",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Jakarta",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Jayapura",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Jerusalem",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Kabul",
+  "january_2027": "UTC+04:30",
+  "july_2027": "UTC+04:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Kamchatka",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Karachi",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Katmandu",
+  "january_2027": "UTC+05:45",
+  "july_2027": "UTC+05:45",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Khandyga",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Krasnoyarsk",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Kuala_Lumpur",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Kuching",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Kuwait",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Macau",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Magadan",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Makassar",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Manila",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Muscat",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Nicosia",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Asia/Novokuznetsk",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Novosibirsk",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Omsk",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Oral",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Phnom_Penh",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Pontianak",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Pyongyang",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Qatar",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Qostanay",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Qyzylorda",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Rangoon",
+  "january_2027": "UTC+06:30",
+  "july_2027": "UTC+06:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Riyadh",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Saigon",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Sakhalin",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Samarkand",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Seoul",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Shanghai",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Singapore",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Srednekolymsk",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Taipei",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Tashkent",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Tbilisi",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Tehran",
+  "january_2027": "UTC+03:30",
+  "july_2027": "UTC+03:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Thimphu",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Tokyo",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Tomsk",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Ulaanbaatar",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Urumqi",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Ust-Nera",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Vientiane",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Vladivostok",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Yakutsk",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Yekaterinburg",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Asia/Yerevan",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Atlantic/Azores",
+  "january_2027": "UTC-01:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Atlantic/Bermuda",
+  "january_2027": "UTC-04:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Atlantic/Canary",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Atlantic/Cape_Verde",
+  "january_2027": "UTC-01:00",
+  "july_2027": "UTC-01:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Atlantic/Faeroe",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Atlantic/Madeira",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Atlantic/Reykjavik",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Atlantic/South_Georgia",
+  "january_2027": "UTC-02:00",
+  "july_2027": "UTC-02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Atlantic/St_Helena",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Atlantic/Stanley",
+  "january_2027": "UTC-03:00",
+  "july_2027": "UTC-03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Adelaide",
+  "january_2027": "UTC+10:30",
+  "july_2027": "UTC+09:30",
+  "clocks_change": true
+ },
+ {
+  "zone": "Australia/Brisbane",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Broken_Hill",
+  "january_2027": "UTC+10:30",
+  "july_2027": "UTC+09:30",
+  "clocks_change": true
+ },
+ {
+  "zone": "Australia/Darwin",
+  "january_2027": "UTC+09:30",
+  "july_2027": "UTC+09:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Eucla",
+  "january_2027": "UTC+08:45",
+  "july_2027": "UTC+08:45",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Hobart",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Australia/Lindeman",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Lord_Howe",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+10:30",
+  "clocks_change": true
+ },
+ {
+  "zone": "Australia/Melbourne",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Australia/Perth",
+  "january_2027": "UTC+08:00",
+  "july_2027": "UTC+08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Australia/Sydney",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Amsterdam",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Andorra",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Astrakhan",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Athens",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Belgrade",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Berlin",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Bratislava",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Brussels",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Bucharest",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Budapest",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Busingen",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Chisinau",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Copenhagen",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Dublin",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Gibraltar",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Guernsey",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Helsinki",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Isle_of_Man",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Istanbul",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Jersey",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Kaliningrad",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Kiev",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Kirov",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Lisbon",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Ljubljana",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/London",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+01:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Luxembourg",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Madrid",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Malta",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Mariehamn",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Minsk",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Monaco",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Moscow",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Oslo",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Paris",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Podgorica",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Prague",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Riga",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Rome",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Samara",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/San_Marino",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Sarajevo",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Saratov",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Simferopol",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Skopje",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Sofia",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Stockholm",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Tallinn",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Tirane",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Ulyanovsk",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Vaduz",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Vatican",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Vienna",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Vilnius",
+  "january_2027": "UTC+02:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Volgograd",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Europe/Warsaw",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Zagreb",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Europe/Zurich",
+  "january_2027": "UTC+01:00",
+  "july_2027": "UTC+02:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Indian/Antananarivo",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Chagos",
+  "january_2027": "UTC+06:00",
+  "july_2027": "UTC+06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Christmas",
+  "january_2027": "UTC+07:00",
+  "july_2027": "UTC+07:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Cocos",
+  "january_2027": "UTC+06:30",
+  "july_2027": "UTC+06:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Comoro",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Kerguelen",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Mahe",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Maldives",
+  "january_2027": "UTC+05:00",
+  "july_2027": "UTC+05:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Mauritius",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Mayotte",
+  "january_2027": "UTC+03:00",
+  "july_2027": "UTC+03:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Indian/Reunion",
+  "january_2027": "UTC+04:00",
+  "july_2027": "UTC+04:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Apia",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+13:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Auckland",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Pacific/Bougainville",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Chatham",
+  "january_2027": "UTC+13:45",
+  "july_2027": "UTC+12:45",
+  "clocks_change": true
+ },
+ {
+  "zone": "Pacific/Easter",
+  "january_2027": "UTC-05:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Pacific/Efate",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Enderbury",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+13:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Fakaofo",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+13:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Fiji",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Funafuti",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Galapagos",
+  "january_2027": "UTC-06:00",
+  "july_2027": "UTC-06:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Gambier",
+  "january_2027": "UTC-09:00",
+  "july_2027": "UTC-09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Guadalcanal",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Guam",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Honolulu",
+  "january_2027": "UTC-10:00",
+  "july_2027": "UTC-10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Kiritimati",
+  "january_2027": "UTC+14:00",
+  "july_2027": "UTC+14:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Kosrae",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Kwajalein",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Majuro",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Marquesas",
+  "january_2027": "UTC-09:30",
+  "july_2027": "UTC-09:30",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Midway",
+  "january_2027": "UTC-11:00",
+  "july_2027": "UTC-11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Nauru",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Niue",
+  "january_2027": "UTC-11:00",
+  "july_2027": "UTC-11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Norfolk",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": true
+ },
+ {
+  "zone": "Pacific/Noumea",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Pago_Pago",
+  "january_2027": "UTC-11:00",
+  "july_2027": "UTC-11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Palau",
+  "january_2027": "UTC+09:00",
+  "july_2027": "UTC+09:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Pitcairn",
+  "january_2027": "UTC-08:00",
+  "july_2027": "UTC-08:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Ponape",
+  "january_2027": "UTC+11:00",
+  "july_2027": "UTC+11:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Port_Moresby",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Rarotonga",
+  "january_2027": "UTC-10:00",
+  "july_2027": "UTC-10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Saipan",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Tahiti",
+  "january_2027": "UTC-10:00",
+  "july_2027": "UTC-10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Tarawa",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Tongatapu",
+  "january_2027": "UTC+13:00",
+  "july_2027": "UTC+13:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Truk",
+  "january_2027": "UTC+10:00",
+  "july_2027": "UTC+10:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Wake",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "Pacific/Wallis",
+  "january_2027": "UTC+12:00",
+  "july_2027": "UTC+12:00",
+  "clocks_change": false
+ },
+ {
+  "zone": "UTC",
+  "january_2027": "UTC+00:00",
+  "july_2027": "UTC+00:00",
+  "clocks_change": false
+ }
+]

@@ -1,0 +1,12 @@
+{
+  "name": "discord-timestamp-bulk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Paste a list of events and get a Discord timestamp code for each one, in any time zone with daylight saving handled. Free browser tool and JavaScript module",
+  "main": "lib/bulk.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT"
+}

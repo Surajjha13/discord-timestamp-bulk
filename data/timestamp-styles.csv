@@ -1,0 +1,10 @@
+style,name,in_discord_docs,code,example_en_us_utc
+t,Short time,true,<t:1798761600:t>,12:00 AM
+T,Long time,true,<t:1798761600:T>,12:00:00 AM
+d,Short date,true,<t:1798761600:d>,1/1/2027
+D,Long date,true,<t:1798761600:D>,"January 1, 2027"
+f,Short date/time,true,<t:1798761600:f>,"January 1, 2027 at 12:00 AM"
+F,Long date/time,true,<t:1798761600:F>,"Friday, January 1, 2027 at 12:00 AM"
+s,Numeric date/time,false,<t:1798761600:s>,"1/1/2027, 12:00 AM"
+S,Numeric date/long time,false,<t:1798761600:S>,"1/1/2027, 12:00:00 AM"
+R,Relative,true,<t:1798761600:R>,in 2 hours
